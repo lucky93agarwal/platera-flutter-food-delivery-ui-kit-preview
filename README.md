@@ -108,6 +108,7 @@
 
 - 📖 [Customization guide](docs/CUSTOMIZATION.md) – rename, colours, add a language, dark mode, connect an API, icon &amp; splash, release builds
 - ✍️ Article: [Flutter Food Delivery App UI Kit with GetX and Hindi](https://dev.to/lucky_agarwal_90b903963b4/flutter-food-delivery-app-ui-kit-with-getx-and-hindi-1k01)
+- 🛠 Tutorial: [How to Customize a Flutter Food Delivery App (Rename, Theme, Hindi, API & Release Build)](https://dev.to/lucky_agarwal_90b903963b4/how-to-customize-a-flutter-food-delivery-app-rename-theme-hindi-api-release-build-12l6)
 
 ## ❓ FAQ
 
