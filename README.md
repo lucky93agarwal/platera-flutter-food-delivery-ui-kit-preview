@@ -40,7 +40,7 @@
 | ▶ **Full demo** (onboarding → order → live tracking → dark → Hindi) | https://youtu.be/Qhr-VK8UhTU |
 | 📱 Short – 60+ screens | https://youtube.com/shorts/RW1Lhqa0XnA |
 | 📱 Short – Dark mode + Hindi | https://youtube.com/shorts/hr9wUi4sxfU |
-<!-- TODO: add the order-flow Short link here when it is live -->
+| 📱 Short – Order flow in 30 seconds | https://youtube.com/shorts/CaWUqdAscis |
 
 ## 📸 Screenshots
 
